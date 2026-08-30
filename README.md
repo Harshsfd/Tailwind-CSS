@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=230&section=header&text=HARSH%20BHARDWAJ&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20%7C%20AI%20%7C%20NETWORKING&descAlignY=61&descSize=15&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=230&section=header&text=HARSH%20BHARDWAJ&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20%7C%20AI%20%7C%20NETWORKING&descAlignY=61&descSize=15&animation=twinkling" width="100%" alt="Harsh Bhardwaj Header"/>
 
 <br>
 
@@ -13,15 +13,15 @@
 <br><br>
 
 <a href="https://github.com/Harshsfd">
-<img src="https://img.shields.io/badge/GitHub-Harshsfd-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Harshsfd-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/harshsfd/">
-<img src="https://img.shields.io/badge/LinkedIn-Harsh%20Bhardwaj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Harsh%20Bhardwaj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:harshbhardwajsfd@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
@@ -63,31 +63,31 @@ Currently exploring **LLMs, MCP, AI Agents, RAG systems and intelligent develope
 
 ### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,c" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,c" alt="Languages"/>
 
 <br><br>
 
 ### 🎨 Frontend
 
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,bootstrap" />
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,bootstrap" alt="Frontend"/>
 
 <br><br>
 
 ### ⚙️ Backend
 
-<img src="https://skillicons.dev/icons?i=django,nodejs,express" />
+<img src="https://skillicons.dev/icons?i=django,nodejs,express" alt="Backend"/>
 
 <br><br>
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" alt="Databases"/>
 
 <br><br>
 
 ### 🔧 Tools & Deployment
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,netlify,render" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,netlify,render" alt="Tools"/>
 
 </div>
 
@@ -229,28 +229,28 @@ Currently exploring the next generation of intelligent software.
 📍 **Airtel UNOC — Manesar, Gurugram**
 
 ```text
-              🌐 ENTERPRISE NETWORK
-                       │
-        ┌──────────────┼──────────────┐
-        │              │              │
-      MPLS           SD-WAN          VPN
-        │              │              │
-        └──────────────┼──────────────┘
-                       │
-                       ▼
-                🔧 TROUBLESHOOTING
-                       │
-        ┌──────────────┼──────────────┐
-        │              │              │
-       P2P            ILL           FIBER
-        │              │              │
-        └──────────────┼──────────────┘
-                       │
-                       ▼
-                📡 NOC COORDINATION
-                       │
-                       ▼
-                ⏱️ SLA RESOLUTION
+                 🌐 ENTERPRISE NETWORK
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+        MPLS           SD-WAN          VPN
+          │              │              │
+          └──────────────┼──────────────┘
+                         │
+                         ▼
+                  🔧 TROUBLESHOOTING
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+         P2P            ILL           FIBER
+          │              │              │
+          └──────────────┼──────────────┘
+                         │
+                         ▼
+                  📡 NOC COORDINATION
+                         │
+                         ▼
+                  ⏱️ SLA RESOLUTION
 ````
 
 ### Responsibilities
@@ -303,24 +303,24 @@ Currently exploring the next generation of intelligent software.
 
 ```text
                     💡 IDEA
-                      │
-                      ▼
-                 🎨 DESIGN
-                      │
-                      ▼
-                  ⚙️ BUILD
-                      │
-                      ▼
-                   🧪 TEST
-                      │
-                      ▼
-                  🚀 DEPLOY
-                      │
-                      ▼
-                 📈 IMPROVE
-                      │
-                      ▼
-                  🔁 REPEAT
+                       │
+                       ▼
+                   🎨 DESIGN
+                       │
+                       ▼
+                    ⚙️ BUILD
+                       │
+                       ▼
+                    🧪 TEST
+                       │
+                       ▼
+                   🚀 DEPLOY
+                       │
+                       ▼
+                   📈 IMPROVE
+                       │
+                       ▼
+                    🔁 REPEAT
 ```
 
 ### "Think deeply. Build simply. Ship consistently."
@@ -367,31 +367,24 @@ Currently exploring the next generation of intelligent software.
 
 ---
 
-## 🐍 Contribution Activity
+# 🐍 Contribution Activity
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg"
-  width="90%"
-  alt="GitHub Contribution Snake"
-/>
+<img src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg" width="90%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+# 📈 Contribution Graph
 
 <div align="center">
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true"
-  width="95%"
-  alt="Harsh Bhardwaj Contribution Graph"
-/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Harsh Bhardwaj Contribution Graph"/>
 
 </div>
+
 ---
 
 # 📫 Connect With Me
@@ -399,19 +392,19 @@ Currently exploring the next generation of intelligent software.
 <div align="center">
 
 <a href="https://harshbhardwaj-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_Portfolio-Visit-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🌐_Portfolio-Visit-0EA5E9?style=for-the-badge" alt="Portfolio"/>
 </a>
 
 <a href="https://www.linkedin.com/in/harshsfd/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://github.com/Harshsfd">
-<img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="mailto:harshbhardwajsfd@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br><br>
@@ -422,4 +415,89 @@ Currently exploring the next generation of intelligent software.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=140&section=footer&animation=twinkling" width="100%"/> 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=140&section=footer&animation=twinkling" width="100%" alt="Footer"/>
+```
+
+---
+
+# 2. `.github/workflows/snake.yml` — पूरा code
+
+**Ye README mein nahi dalna hai.**
+
+GitHub repository mein:
+
+```text
+.github/workflows/snake.yml
+```
+
+file banao aur ye code paste karo:
+
+```yaml
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Harshsfd
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push Snake to output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+---
+
+## 📁 Final repository structure
+
+Tumhari profile repository mein ye hona chahiye:
+
+```text
+Harshsfd/
+│
+├── README.md
+│
+└── .github/
+    └── workflows/
+        └── snake.yml
+```
+
+Aur workflow run hone ke baad:
+
+```text
+Harshsfd/
+│
+├── main
+│   ├── README.md
+│   └── .github/
+│       └── workflows/
+│           └── snake.yml
+│
+└── output
+    ├── github-contribution-grid-snake.svg
+    └── github-contribution-grid-snake-dark.svg
+```
+
+**Bas `README.md` wala code README mein paste karo aur `snake.yml` wala code workflow file mein.** Dono ko ek hi file mein mat dalna.
