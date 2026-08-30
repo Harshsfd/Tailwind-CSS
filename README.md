@@ -1,8 +1,3 @@
-Yes 👍 You mean **exactly like this — one single `( ```md ... ``` )` copy-paste block**, without explanations in between.
-
-Here is the complete `README.md` code:
-
-````md
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=230&section=header&text=HARSH%20BHARDWAJ&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20%7C%20AI%20%7C%20NETWORKING&descAlignY=61&descSize=15&animation=twinkling" width="100%"/>
@@ -372,42 +367,31 @@ Currently exploring the next generation of intelligent software.
 
 ---
 
-# 🐍 Contribution Activity
+## 🐍 Contribution Activity
 
 <div align="center">
 
-<picture>
-
-<source
-media="(prefers-color-scheme: dark)"
-srcset="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg">
-
-<source
-media="(prefers-color-scheme: light)"
-srcset="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake.svg">
-
 <img
-src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake.svg"
-alt="GitHub Contribution Snake"
-width="95%">
-
-</picture>
+  src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg"
+  width="90%"
+  alt="GitHub Contribution Snake"
+/>
 
 </div>
 
 ---
 
-# 📈 Contribution Graph
+## 📈 Contribution Graph
 
 <div align="center">
 
 <img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true&custom_title=Harsh%20Bhardwaj%27s%20Contribution%20Graph"
-alt="Harsh Bhardwaj Contribution Graph"
-width="95%">
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true"
+  width="95%"
+  alt="Harsh Bhardwaj Contribution Graph"
+/>
 
 </div>
-
 ---
 
 # 📫 Connect With Me
@@ -438,7 +422,4 @@ width="95%">
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=140&section=footer&animation=twinkling" width="100%"/>
-```
-
-**Note:** Is `README.md` ke saath Snake ke liye `.github/workflows/snake.yml` bhi chahiye; warna Snake section broken image dikha sakta hai. Tumhare current README mein Snake aur Contribution Graph sections isi jagah hain. 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=140&section=footer&animation=twinkling" width="100%"/> 
