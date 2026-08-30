@@ -345,18 +345,6 @@ Currently exploring the next generation of intelligent software.
 
 ---
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Harshsfd&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github" height="180" alt="GitHub Stats"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshsfd&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" height="180" alt="Top Languages"/>
-
-</div>
-
----
-
 # 🔥 GitHub Streak
 
 <div align="center">
@@ -372,16 +360,6 @@ Currently exploring the next generation of intelligent software.
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg" width="90%" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Harsh Bhardwaj Contribution Graph"/>
 
 </div>
 
@@ -417,87 +395,3 @@ Currently exploring the next generation of intelligent software.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=140&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 ```
-
----
-
-# 2. `.github/workflows/snake.yml` — पूरा code
-
-**Ye README mein nahi dalna hai.**
-
-GitHub repository mein:
-
-```text
-.github/workflows/snake.yml
-```
-
-file banao aur ye code paste karo:
-
-```yaml
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: Harshsfd
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake to output branch
-        uses: crazy-max/ghaction-github-pages@v5
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
----
-
-## 📁 Final repository structure
-
-Tumhari profile repository mein ye hona chahiye:
-
-```text
-Harshsfd/
-│
-├── README.md
-│
-└── .github/
-    └── workflows/
-        └── snake.yml
-```
-
-Aur workflow run hone ke baad:
-
-```text
-Harshsfd/
-│
-├── main
-│   ├── README.md
-│   └── .github/
-│       └── workflows/
-│           └── snake.yml
-│
-└── output
-    ├── github-contribution-grid-snake.svg
-    └── github-contribution-grid-snake-dark.svg
-```
-
-**Bas `README.md` wala code README mein paste karo aur `snake.yml` wala code workflow file mein.** Dono ko ek hi file mein mat dalna.
