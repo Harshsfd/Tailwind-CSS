@@ -1,317 +1,413 @@
-# 👋 Hi, I'm Harsh Bhardwaj
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Engineer;Full+Stack+Developer;AI+Integration+Enthusiast;Network+Engineer;Building+Scalable+%26+Secure+Applications" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=230&section=header&text=HARSH%20BHARDWAJ&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER%20%7C%20AI%20%7C%20NETWORKING&descAlignY=60&descSize=15&animation=twinkling" width="100%"/>
 
-<p align="center">
-  <a href="https://github.com/Harshsfd">
-    <img src="https://komarev.com/ghpvc/?username=Harshsfd&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/Harshsfd?tab=followers">
-    <img src="https://img.shields.io/github/followers/Harshsfd?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers"/>
-  </a>
-</p>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+Scalable+Web+Applications+%F0%9F%9A%80;Engineering+AI-Powered+Experiences+%F0%9F%A4%96;Designing+Secure+REST+APIs+%E2%9A%A1;Exploring+MCP%2C+LLMs+%26+AI+Agents+%F0%9F%A7%A0;Solving+Real-World+Network+Problems+%F0%9F%8C%90" alt="Typing Animation"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Harshsfd&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+<a href="https://github.com/Harshsfd">
+<img src="https://img.shields.io/badge/GitHub-Harshsfd-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/harshsfd/">
+<img src="https://img.shields.io/badge/LinkedIn-Harsh%20Bhardwaj-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:harshbhardwajsfd@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</div>
 
 ---
 
-## 🚀 About Me
+## ⚡ `$ whoami`
 
-```typescript
-const harsh = {
-    role: "Software Engineer",
-    focus: [
-        "Full Stack Development",
-        "Backend & API Engineering",
-        "AI Integration",
-        "Enterprise Networking"
-    ],
+```bash
+harsh@github:~$ whoami
 
-    languages: ["Python", "JavaScript", "TypeScript", "C"],
+Software Engineer
+├── Full Stack Developer
+├── Backend & API Engineer
+├── AI Integration Developer
+└── Network Engineer
 
-    backend: ["Django", "Node.js", "Express.js", "REST APIs"],
+harsh@github:~$ current_focus
 
-    frontend: ["React.js", "Tailwind CSS", "Vite", "Bootstrap"],
+→ Full Stack Applications
+→ AI / LLM Applications
+→ MCP & AI Agents
+→ REST API Architecture
+→ Network Automation
 
-    databases: ["MongoDB", "MySQL", "SQLite"],
+harsh@github:~$ mission
 
-    ai: ["OpenAI", "LangChain", "Hugging Face", "Gemini", "Groq"],
-
-    networking: [
-        "TCP/IP",
-        "MPLS",
-        "SD-WAN",
-        "VPN",
-        "Routing & Switching",
-        "Cisco IOS"
-    ],
-
-    currently: "Building software + solving real-world infrastructure problems",
-    goal: "Grow as a Software Engineer & build impactful products"
-};
+Build software that is useful.
+Make systems scalable.
+Keep learning. Keep shipping.
 ```
 
-🎯 **Software Engineer** focused on Full Stack Development, API Engineering, and AI-powered applications.
+---
 
-💻 I build applications using **Python, Django, React.js, Node.js, Express.js, and MongoDB**.
+## 🧠 About Me
 
-🤖 Exploring **LLMs, AI APIs, LangChain, RAG, and AI-powered developer tools**.
+> **I build at the intersection of software, AI, and infrastructure.**
 
-🌐 I also have hands-on experience in **enterprise networking and NOC operations**.
+I'm a **Computer Science Engineer** passionate about building modern, scalable and secure applications.
 
-⚡ I enjoy turning ideas into **scalable, secure, and production-ready applications**.
+My development experience spans **Full Stack Development, Backend Engineering, REST APIs, AI integrations, databases, and enterprise networking**.
+
+Currently, I'm exploring the next generation of software development through **LLMs, MCP, AI agents, RAG systems and intelligent developer tools**.
+
+### 🚀 What I Do
+
+* 💻 Build full-stack web applications
+* ⚙️ Design and develop REST APIs
+* 🤖 Integrate AI models into real applications
+* 🧠 Explore LLMs, RAG, MCP & AI Agents
+* 🗄️ Work with SQL & NoSQL databases
+* 🌐 Troubleshoot enterprise network infrastructure
+* 🔐 Focus on secure and scalable systems
+* 📈 Continuously improve engineering skills
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠️ Technology Universe
 
-### 👨‍💻 Programming Languages
+<div align="center">
 
-<p>
+### 💻 Languages
+
 <img src="https://skillicons.dev/icons?i=python,js,ts,c" />
-</p>
 
 ### 🎨 Frontend
 
-<p>
 <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,bootstrap" />
-</p>
 
 ### ⚙️ Backend
 
-<p>
 <img src="https://skillicons.dev/icons?i=django,nodejs,express" />
-</p>
 
-### 🗄️ Databases
+### 🗄️ Database
 
-<p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" />
-</p>
 
-### 🤖 AI / Machine Learning
+### 🤖 AI / LLM
 
-<p>
 <img src="https://skillicons.dev/icons?i=python" />
-</p>
 
-**OpenAI • LangChain • Hugging Face • Gemini • Groq • Mistral • Anthropic • Streamlit**
+<br/>
 
-### 🔧 Tools & DevOps
+`OpenAI` `LangChain` `Hugging Face` `Gemini` `Groq` `Mistral` `Anthropic` `Streamlit`
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,netlify,render" />
-</p>
+### 🔧 Tools & Deployment
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,netlify" />
 
 ### 🌐 Networking
 
-`TCP/IP` `MPLS` `SD-WAN` `VPN` `P2P` `Routing & Switching` `Cisco IOS` `Enterprise NOC`
+`TCP/IP` • `MPLS` • `SD-WAN` • `VPN` • `P2P` • `Routing & Switching` • `Cisco IOS`
+
+</div>
 
 ---
 
-# 💼 Professional Experience
+# 🚀 What I've Built
 
-### 🏢 Diversified Network and Infra Solutions Pvt. Ltd.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Network Engineer L1.5 — Deployed at Airtel UNOC**
-📍 Gurugram, India | **Oct 2025 – Present**
+## 🎓 A-SAC
 
-* 🔧 Troubleshooting enterprise connectivity issues across **MPLS, ILL, SD-WAN, VPN, and P2P circuits**.
-* 🌐 Performing link and connectivity troubleshooting in enterprise network environments.
-* 📡 Working with NOC and field teams to resolve network incidents.
-* ⏱️ Supporting SLA-driven troubleshooting and incident resolution.
-* 🔍 Diagnosing link status, ONT, port, fiber, and connectivity-related issues.
+### Achievers Study Abroad
 
----
+A production-grade education platform designed for the study-abroad ecosystem.
 
-### 🏢 Pie Infocomm Pvt. Ltd.
+**Built With**
 
-**Junior Software Developer Intern**
-📍 Noida, India | **Aug 2022 – Sep 2022**
+`React.js` `TypeScript` `Tailwind CSS`
 
-* 🚀 Built and deployed web modules using **Python and Django**.
-* ⚡ Improved internal process efficiency by approximately **30%**.
-* 🔥 Optimized REST API performance by approximately **25%** through ORM query optimization.
-* 🗄️ Reduced redundant database operations.
-* 🤝 Collaborated with frontend engineers to improve usability and accessibility.
-
----
-
-# 🚀 Featured Projects
-
-## 🎓 Achievers Study Abroad — A-SAC
-
-**React.js • TypeScript • Tailwind CSS • Framer Motion • EmailJS**
-
-🌐 Production-grade education platform designed for study-abroad services.
+`Framer Motion` `EmailJS` `SEO`
 
 **Highlights**
 
-* ⚛️ Modern React + TypeScript architecture
-* 🎨 Responsive Tailwind UI
-* ✨ Framer Motion animations
-* 📧 EmailJS lead-generation integration
-* 🔎 SEO optimization
-* 📱 Responsive design
+* ⚡ Modern React architecture
+* 🎨 Responsive UI
+* ✨ Smooth animations
+* 📧 Lead generation
+* 🔎 SEO optimized
+* 📱 Mobile responsive
 
-🔗 **Live Project:** [Visit Website](#)
+</td>
 
----
+<td width="50%" valign="top">
 
 ## 🤖 Multi AI Chatbot
 
-**React.js • Node.js • Express.js • AI APIs**
+### Multi-Model AI Platform
 
-A multi-model AI chatbot designed to interact with multiple leading AI providers from a single interface.
+A unified conversational AI application integrating multiple leading AI providers.
 
-**Integrated Models / Providers**
+**AI Providers**
 
-`OpenAI` `Groq` `Gemini` `Mistral` `Anthropic`
+`OpenAI` `Groq` `Gemini`
 
-**Features**
-
-* 🔄 Real-time streaming responses
-* 🔀 Dynamic model switching
-* 🔐 Secure API authentication
-* ⚡ Multi-provider architecture
-* 💬 Modern conversational UI
-
-🔗 **Live Project:** [Visit Project](#)
-
----
-
-## 🔌 MCP Showcase Platform
-
-**React.js • Node.js • Express.js**
-
-A full-stack platform for showcasing and managing MCP-related projects and integrations.
+`Mistral` `Anthropic`
 
 **Highlights**
 
-* ⚛️ React-based frontend
-* 🟢 Node.js + Express backend
-* 🔌 Modular API architecture
-* 🔐 Security-focused backend design
-* 📦 Dynamic project management
+* 🔄 Real-time streaming
+* 🔀 Dynamic model switching
+* 🔐 Secure authentication
+* ⚡ Multi-provider architecture
+* 💬 Modern chat experience
 
-🔗 **Live Project:** [Visit Project](#)
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+## 🔌 MCP Showcase Platform
+
+### Model Context Protocol
+
+A full-stack platform focused on showcasing MCP projects and integrations.
+
+**Built With**
+
+`React` `Node.js` `Express.js`
+
+**Highlights**
+
+* 🔌 MCP-focused architecture
+* ⚛️ React frontend
+* 🟢 Node.js backend
+* 🔐 Security-focused APIs
+* 📦 Modular architecture
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🧠 AI & Developer Tools
+
+### Exploring What's Next
+
+Currently experimenting with:
+
+`LLMs` `RAG` `MCP`
+
+`AI Agents` `Embeddings`
+
+`AI APIs` `Developer Tools`
+
+**Goal**
+
+> Build intelligent software that can understand, reason and interact with real-world systems.
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 🧠 Currently Exploring
+# 💼 Experience
+
+### 🟢 Network Engineer L1.5
+
+**Diversified Network and Infra Solutions Pvt. Ltd.**
+`Oct 2025 — Present` • `Airtel UNOC, Manesar`
 
 ```text
-                    ┌──────────────────────┐
-                    │    Software Engineer │
-                    └──────────┬───────────┘
-                               │
-             ┌─────────────────┼─────────────────┐
-             ▼                 ▼                 ▼
-        Full Stack           AI/LLM          Backend
-             │                 │                 │
-       React / Node        RAG / MCP        Django / APIs
-       TypeScript          Agents           Databases
-             │                 │                 │
-             └─────────────────┼─────────────────┘
-                               ▼
-                    Production Applications
+Enterprise Network Operations
+        │
+        ├── MPLS
+        ├── ILL
+        ├── SD-WAN
+        ├── VPN
+        ├── P2P
+        └── Link Troubleshooting
+                │
+                ▼
+        NOC + Field Coordination
+                │
+                ▼
+        SLA-driven Resolution
 ```
 
-* 🤖 Generative AI & LLM Applications
-* 🔌 Model Context Protocol (MCP)
-* 🧠 RAG & AI Agents
-* ⚙️ Backend Architecture
-* ☁️ Cloud & Deployment
-* 🔐 Secure API Development
-* 🌐 Network Automation
+* 🔧 Troubleshooting enterprise connectivity issues
+* 🌐 Working with MPLS, ILL, SD-WAN, VPN & P2P circuits
+* 📡 Link and connectivity troubleshooting
+* 🔍 ONT, port, fiber and link-level investigation
+* 🤝 Coordination with NOC and field teams
+* ⏱️ SLA-focused incident resolution
+
+---
+
+### 🔵 Junior Software Developer Intern
+
+**Pie Infocomm Pvt. Ltd.**
+`Aug 2022 — Sep 2022` • `Noida`
+
+* 🐍 Developed web modules using **Python & Django**
+* ⚡ Improved internal process efficiency by **30%**
+* 🚀 Optimized REST API performance by **25%**
+* 🗄️ Improved ORM queries and reduced redundant database calls
+* 🤝 Collaborated with frontend engineers
 
 ---
 
 # 🏆 Achievements
 
-🏅 **150+ Coding Challenges** solved on GeeksforGeeks & HackerRank
+<div align="center">
 
-🥈 **2nd Place** — Project Display Event, SIET Nilokheri (2024)
+| 🏅 Achievement                  |        Result        |
+| :------------------------------ | :------------------: |
+| 💻 Coding Challenges            |       **150+**       |
+| 🥈 Project Display Event        | **2nd Place — 2024** |
+| 👨‍💻 Tech Fest Leadership      |  **10-Member Team**  |
+| 🎓 B.Tech CSE                   |     **7.5 CGPA**     |
+| 📚 Diploma Computer Engineering |     **8.0 CGPA**     |
 
-👨‍💻 **Event Coordinator** — Led a **10-member team** for Code ’N’ Complete Tech Fest
+</div>
 
-🎓 **B.Tech Computer Science & Engineering** — CGPA: **7.5/10**
+---
 
-📚 **Diploma in Computer Engineering** — CGPA: **8.0/10**
+# 🧩 My Engineering Mindset
+
+```text
+                    ┌──────────────────────┐
+                    │       IDEA 💡        │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │      DESIGN 🎨       │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │       BUILD ⚙️       │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │       TEST 🧪        │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │      DEPLOY 🚀       │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │     IMPROVE 🔥       │
+                    └──────────────────────┘
+```
+
+> **Think deeply. Build simply. Ship consistently.**
 
 ---
 
 # 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshsfd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshsfd&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Harshsfd&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" height="180"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshsfd&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="180"/>
+
+</div>
 
 ---
 
-# 🔥 GitHub Streak
+# 🔥 Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Harshsfd&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Harshsfd&theme=tokyonight&hide_border=true&border_radius=10" />
+
+</div>
+
+---
+
+# 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg" width="90%" />
+
+</div>
 
 ---
 
 # 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true" />
-</p>
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true&custom_title=Harsh%20Bhardwaj's%20Contribution%20Graph" width="95%"/>
+
+</div>
 
 ---
 
-# 🐍 Contribution Snake
+# 🎯 2026 Focus
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-</p>
+```text
+╔════════════════════════════════════════════════════╗
+║                 2026 ENGINEERING GOALS             ║
+╠════════════════════════════════════════════════════╣
+║                                                    ║
+║  ████████████████████░░  Full Stack Development   ║
+║  ██████████████████░░░░  AI / LLM Engineering     ║
+║  ████████████████░░░░░░  MCP & AI Agents          ║
+║  ██████████████░░░░░░░░  Backend Architecture     ║
+║  ████████████░░░░░░░░░░  Cloud & DevOps           ║
+║  ██████████░░░░░░░░░░░░  Network Automation       ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
+```
 
 ---
 
-# 💡 My Developer Philosophy
+# 🌐 Let's Connect
 
-> **"Build it. Break it. Understand it. Improve it."**
-
-I believe the best developers don't just write code — they understand the **systems behind the code**.
-
-From frontend interfaces to backend APIs, AI integrations, databases, and enterprise networks, I enjoy understanding how everything connects together.
-
----
-
-# 📫 Let's Connect
-
-<p align="center">
+<div align="center">
 
 <a href="https://harshbhardwaj-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/🌐_Portfolio-Visit-0EA5E9?style=for-the-badge"/>
 </a>
 
 <a href="https://www.linkedin.com/in/harshsfd/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Harshsfd">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="mailto:harshbhardwajsfd@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-</p>
+</div>
 
----
+<br/>
 
-<p align="center">
+<div align="center">
 
-### ⭐ If you find my projects useful, consider giving them a star!
+### 💬 *"Code is not just about making things work — it's about making systems better."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6C63FF&height=120&section=footer"/>
+<br/>
 
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=140&section=footer&animation=twinkling"/>
+
+</div>
