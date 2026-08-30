@@ -394,4 +394,3 @@ Currently exploring the next generation of intelligent software.
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=140&section=footer&animation=twinkling" width="100%" alt="Footer"/>
-```
