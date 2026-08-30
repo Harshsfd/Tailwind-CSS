@@ -1,258 +1,317 @@
-\documentclass[10pt,letterpaper]{article}
+# 👋 Hi, I'm Harsh Bhardwaj
 
-% ---------- Packages ----------
-\usepackage[
-    top=0.45in,
-    bottom=0.45in,
-    left=0.55in,
-    right=0.55in
-]{geometry}
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Engineer;Full+Stack+Developer;AI+Integration+Enthusiast;Network+Engineer;Building+Scalable+%26+Secure+Applications" alt="Typing SVG" />
+</p>
 
-\usepackage{enumitem}
-\usepackage{titlesec}
-\usepackage{hyperref}
-\usepackage{xcolor}
-\usepackage{tabularx}
-\usepackage{array}
-\usepackage{ragged2e}
-\usepackage{microtype}
+<p align="center">
+  <a href="https://github.com/Harshsfd">
+    <img src="https://komarev.com/ghpvc/?username=Harshsfd&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/Harshsfd?tab=followers">
+    <img src="https://img.shields.io/github/followers/Harshsfd?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers"/>
+  </a>
+</p>
 
-% ---------- Hyperlinks ----------
-\hypersetup{
-    colorlinks=true,
-    urlcolor=black,
-    linkcolor=black
-}
+---
 
-% ---------- General ----------
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
+## 🚀 About Me
 
-\setlist[itemize]{
-    leftmargin=14pt,
-    itemsep=1pt,
-    topsep=2pt,
-    parsep=0pt,
-    partopsep=0pt
-}
+```typescript
+const harsh = {
+    role: "Software Engineer",
+    focus: [
+        "Full Stack Development",
+        "Backend & API Engineering",
+        "AI Integration",
+        "Enterprise Networking"
+    ],
 
-% ---------- Section Formatting ----------
-\titleformat{\section}
-    {\large\bfseries}
-    {}
-    {0em}
-    {}
-    [\vspace{-4pt}\hrule\vspace{3pt}]
+    languages: ["Python", "JavaScript", "TypeScript", "C"],
 
-\titlespacing*{\section}{0pt}{6pt}{2pt}
+    backend: ["Django", "Node.js", "Express.js", "REST APIs"],
 
-% ---------- Custom Commands ----------
-\newcommand{\resumeSubheading}[4]{
-    \vspace{1pt}
-    \begin{tabularx}{\textwidth}{@{}X r@{}}
-        \textbf{#1} & \textbf{#2} \\
-        \textit{#3} & \textit{#4} \\
-    \end{tabularx}
-    \vspace{-3pt}
-}
+    frontend: ["React.js", "Tailwind CSS", "Vite", "Bootstrap"],
 
-\newcommand{\resumeProject}[2]{
-    \vspace{1pt}
-    \begin{tabularx}{\textwidth}{@{}X r@{}}
-        \textbf{#1} & \textit{#2} \\
-    \end{tabularx}
-    \vspace{-3pt}
-}
+    databases: ["MongoDB", "MySQL", "SQLite"],
 
-\newcommand{\resumeItem}[1]{
-    \item \small{#1}
-}
+    ai: ["OpenAI", "LangChain", "Hugging Face", "Gemini", "Groq"],
 
-% ---------- Document ----------
-\begin{document}
+    networking: [
+        "TCP/IP",
+        "MPLS",
+        "SD-WAN",
+        "VPN",
+        "Routing & Switching",
+        "Cisco IOS"
+    ],
 
-% =========================================================
-% HEADER
-% =========================================================
+    currently: "Building software + solving real-world infrastructure problems",
+    goal: "Grow as a Software Engineer & build impactful products"
+};
+```
 
-\begin{center}
+🎯 **Software Engineer** focused on Full Stack Development, API Engineering, and AI-powered applications.
 
-    {\Huge \textbf{Harsh Bhardwaj}} \\[4pt]
+💻 I build applications using **Python, Django, React.js, Node.js, Express.js, and MongoDB**.
 
-    \textbf{
-        Software Engineer \;|\; Full-Stack Developer \;|\; Backend Developer
-    } \\[5pt]
+🤖 Exploring **LLMs, AI APIs, LangChain, RAG, and AI-powered developer tools**.
 
-    Haryana, India
-    \;|\;
-    +91-8569921708
-    \;|\;
-    \href{mailto:harshbhardwajsfd@gmail.com}{harshbhardwajsfd@gmail.com}
-    \\[3pt]
+🌐 I also have hands-on experience in **enterprise networking and NOC operations**.
 
-    \href{https://harshbhardwaj-portfolio.vercel.app/}{Portfolio}
-    \;|\;
-    \href{https://www.linkedin.com/in/harshsfd/}{LinkedIn}
-    \;|\;
-    \href{https://github.com/Harshsfd}{GitHub}
+⚡ I enjoy turning ideas into **scalable, secure, and production-ready applications**.
 
-\end{center}
+---
 
-\vspace{-3pt}
+# 🛠️ Tech Stack
 
-% =========================================================
-% SUMMARY
-% =========================================================
+### 👨‍💻 Programming Languages
 
-\section{Professional Summary}
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,c" />
+</p>
 
-\small
-Software Engineer and Full-Stack Developer with hands-on experience building web applications,
-REST APIs, AI-powered applications, and production-oriented platforms using
-\textbf{Python, Django, React.js, Node.js, Express.js, TypeScript, and MongoDB}.
-Experienced in integrating \textbf{OpenAI, Gemini, Groq, Mistral, Anthropic, LangChain, and Hugging Face}
-into practical applications. Strong understanding of API architecture, authentication,
-databases, Git, deployment, and software development workflows, complemented by
-enterprise networking experience across \textbf{MPLS, SD-WAN, VPN, TCP/IP, and routing/switching}.
+### 🎨 Frontend
 
-% =========================================================
-% TECHNICAL SKILLS
-% =========================================================
+<p>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,bootstrap" />
+</p>
 
-\section{Technical Skills}
+### ⚙️ Backend
 
-\small
+<p>
+<img src="https://skillicons.dev/icons?i=django,nodejs,express" />
+</p>
 
-\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{1.45in} X@{}}
+### 🗄️ Databases
 
-Languages &
-Python, JavaScript (ES6+), TypeScript, C \\
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" />
+</p>
 
-Frontend &
-React.js, HTML5, CSS3, Tailwind CSS, Vite, Bootstrap, shadcn/ui, Framer Motion \\
+### 🤖 AI / Machine Learning
 
-Backend &
-Django, Node.js, Express.js, REST APIs, JWT Authentication, ORM \\
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
 
-Databases &
-MongoDB, MySQL, SQLite \\
+**OpenAI • LangChain • Hugging Face • Gemini • Groq • Mistral • Anthropic • Streamlit**
 
-AI / ML &
-OpenAI API, Gemini API, Groq, Mistral, Anthropic, LangChain, Hugging Face, Streamlit \\
+### 🔧 Tools & DevOps
 
-DevOps / Tools &
-Git, GitHub, Postman, Vercel, Netlify, Render \\
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,netlify,render" />
+</p>
 
-Networking &
-TCP/IP, MPLS, SD-WAN, VPN, Routing \& Switching, Cisco IOS \\
+### 🌐 Networking
 
-\end{tabularx}
+`TCP/IP` `MPLS` `SD-WAN` `VPN` `P2P` `Routing & Switching` `Cisco IOS` `Enterprise NOC`
 
-% =========================================================
-% EXPERIENCE
-% =========================================================
+---
 
-\section{Professional Experience}
+# 💼 Professional Experience
 
-\resumeSubheading
-{Diversified Network and Infra Solutions Pvt. Ltd.}
-{Oct 2025 -- Present}
-{Network Engineer L1.5 --- Deployed at Airtel UNOC}
-{Gurugram, India}
+### 🏢 Diversified Network and Infra Solutions Pvt. Ltd.
 
-\begin{itemize}
-    \resumeItem{Troubleshoot enterprise connectivity incidents across \textbf{MPLS, ILL, SD-WAN, VPN, P2P, and FTTH} circuits while coordinating with NOC and field teams to meet SLA requirements.}
-    \resumeItem{Perform end-to-end link troubleshooting including \textbf{ONT, port status, fiber connectivity, media converters, and circuit health} across enterprise customer networks.}
-    \resumeItem{Analyze network faults using TCP/IP fundamentals, routing/switching concepts, and structured incident-troubleshooting workflows.}
-\end{itemize}
+**Network Engineer L1.5 — Deployed at Airtel UNOC**
+📍 Gurugram, India | **Oct 2025 – Present**
 
-\resumeSubheading
-{Pie Infocomm Pvt. Ltd.}
-{Aug 2022 -- Sep 2022}
-{Junior Software Developer Intern}
-{Noida, India}
+* 🔧 Troubleshooting enterprise connectivity issues across **MPLS, ILL, SD-WAN, VPN, and P2P circuits**.
+* 🌐 Performing link and connectivity troubleshooting in enterprise network environments.
+* 📡 Working with NOC and field teams to resolve network incidents.
+* ⏱️ Supporting SLA-driven troubleshooting and incident resolution.
+* 🔍 Diagnosing link status, ONT, port, fiber, and connectivity-related issues.
 
-\begin{itemize}
-    \resumeItem{Developed and deployed web modules using \textbf{Python and Django}, contributing to a reported \textbf{30\% improvement in internal process efficiency}.}
-    \resumeItem{Optimized REST API performance by \textbf{25\%} through ORM query refinement and reduction of redundant database operations.}
-    \resumeItem{Collaborated with frontend engineers to improve application usability, accessibility, and integration between frontend and backend services.}
-\end{itemize}
+---
 
-% =========================================================
-% PROJECTS
-% =========================================================
+### 🏢 Pie Infocomm Pvt. Ltd.
 
-\section{Selected Projects}
+**Junior Software Developer Intern**
+📍 Noida, India | **Aug 2022 – Sep 2022**
 
-\resumeProject
-{Achievers Study Abroad (A-SAC)}
-{\href{https://achieversstudyabroad.com/}{Live}}
+* 🚀 Built and deployed web modules using **Python and Django**.
+* ⚡ Improved internal process efficiency by approximately **30%**.
+* 🔥 Optimized REST API performance by approximately **25%** through ORM query optimization.
+* 🗄️ Reduced redundant database operations.
+* 🤝 Collaborated with frontend engineers to improve usability and accessibility.
 
-\begin{itemize}
-    \resumeItem{Built a production-oriented education platform using \textbf{React.js, TypeScript, Tailwind CSS, and Framer Motion}.}
-    \resumeItem{Implemented lead-generation workflows with \textbf{EmailJS} and applied SEO optimization to improve organic discoverability.}
-\end{itemize}
+---
 
-\resumeProject
-{MCP Showcase Platform}
-{\href{https://github.com/Harshsfd}{GitHub}}
+# 🚀 Featured Projects
 
-\begin{itemize}
-    \resumeItem{Engineered a full-stack platform using \textbf{React.js, Node.js, and Express.js} for managing and presenting dynamic MCP project data.}
-    \resumeItem{Designed modular REST APIs with separation of concerns to improve maintainability, scalability, and application security.}
-\end{itemize}
+## 🎓 Achievers Study Abroad — A-SAC
 
-\resumeProject
-{Multi-AI Chatbot}
-{\href{https://github.com/Harshsfd}{GitHub}}
+**React.js • TypeScript • Tailwind CSS • Framer Motion • EmailJS**
 
-\begin{itemize}
-    \resumeItem{Developed a multi-model AI chatbot integrating \textbf{OpenAI, Groq, Gemini, Mistral, and Anthropic} through a unified application interface.}
-    \resumeItem{Implemented real-time response streaming, model switching, and authenticated API access for an interactive AI experience.}
-\end{itemize}
+🌐 Production-grade education platform designed for study-abroad services.
 
-% =========================================================
-% EDUCATION
-% =========================================================
+**Highlights**
 
-\section{Education}
+* ⚛️ Modern React + TypeScript architecture
+* 🎨 Responsive Tailwind UI
+* ✨ Framer Motion animations
+* 📧 EmailJS lead-generation integration
+* 🔎 SEO optimization
+* 📱 Responsive design
 
-\resumeSubheading
-{Government Engineering College, Nilokheri}
-{2022 -- 2025}
-{B.Tech in Computer Science and Engineering --- CGPA: 7.5/10}
-{Haryana, India}
+🔗 **Live Project:** [Visit Website](#)
 
-\resumeSubheading
-{Government Polytechnic, Nilokheri}
-{2019 -- 2022}
-{Diploma in Computer Engineering --- CGPA: 8.0/10}
-{Haryana, India}
+---
 
-% =========================================================
-% CERTIFICATIONS
-% =========================================================
+## 🤖 Multi AI Chatbot
 
-\section{Certifications}
+**React.js • Node.js • Express.js • AI APIs**
 
-\small
-\textbf{Python for Everybody} --- Coursera, University of Michigan
-\quad | \quad
-\textbf{Full Stack Web Development with React and Node.js} --- Udemy
-\quad | \quad
-\textbf{AI Tools \& Prompt Engineering} --- OpenAI / Hugging Face Practical
+A multi-model AI chatbot designed to interact with multiple leading AI providers from a single interface.
 
-% =========================================================
-% ACHIEVEMENTS
-% =========================================================
+**Integrated Models / Providers**
 
-\section{Achievements}
+`OpenAI` `Groq` `Gemini` `Mistral` `Anthropic`
 
-\begin{itemize}
-    \resumeItem{Solved \textbf{150+ coding challenges} across GeeksforGeeks and HackerRank.}
-    \resumeItem{Secured \textbf{2nd place} in the Project Display Event at SIET Nilokheri, 2024.}
-    \resumeItem{Led a \textbf{10-member team} as Event Coordinator for the Code 'N' Complete Tech Fest.}
-\end{itemize}
+**Features**
 
-\end{document}
+* 🔄 Real-time streaming responses
+* 🔀 Dynamic model switching
+* 🔐 Secure API authentication
+* ⚡ Multi-provider architecture
+* 💬 Modern conversational UI
+
+🔗 **Live Project:** [Visit Project](#)
+
+---
+
+## 🔌 MCP Showcase Platform
+
+**React.js • Node.js • Express.js**
+
+A full-stack platform for showcasing and managing MCP-related projects and integrations.
+
+**Highlights**
+
+* ⚛️ React-based frontend
+* 🟢 Node.js + Express backend
+* 🔌 Modular API architecture
+* 🔐 Security-focused backend design
+* 📦 Dynamic project management
+
+🔗 **Live Project:** [Visit Project](#)
+
+---
+
+# 🧠 Currently Exploring
+
+```text
+                    ┌──────────────────────┐
+                    │    Software Engineer │
+                    └──────────┬───────────┘
+                               │
+             ┌─────────────────┼─────────────────┐
+             ▼                 ▼                 ▼
+        Full Stack           AI/LLM          Backend
+             │                 │                 │
+       React / Node        RAG / MCP        Django / APIs
+       TypeScript          Agents           Databases
+             │                 │                 │
+             └─────────────────┼─────────────────┘
+                               ▼
+                    Production Applications
+```
+
+* 🤖 Generative AI & LLM Applications
+* 🔌 Model Context Protocol (MCP)
+* 🧠 RAG & AI Agents
+* ⚙️ Backend Architecture
+* ☁️ Cloud & Deployment
+* 🔐 Secure API Development
+* 🌐 Network Automation
+
+---
+
+# 🏆 Achievements
+
+🏅 **150+ Coding Challenges** solved on GeeksforGeeks & HackerRank
+
+🥈 **2nd Place** — Project Display Event, SIET Nilokheri (2024)
+
+👨‍💻 **Event Coordinator** — Led a **10-member team** for Code ’N’ Complete Tech Fest
+
+🎓 **B.Tech Computer Science & Engineering** — CGPA: **7.5/10**
+
+📚 **Diploma in Computer Engineering** — CGPA: **8.0/10**
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Harshsfd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshsfd&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Harshsfd&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshsfd&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Harshsfd/Harshsfd/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+---
+
+# 💡 My Developer Philosophy
+
+> **"Build it. Break it. Understand it. Improve it."**
+
+I believe the best developers don't just write code — they understand the **systems behind the code**.
+
+From frontend interfaces to backend APIs, AI integrations, databases, and enterprise networks, I enjoy understanding how everything connects together.
+
+---
+
+# 📫 Let's Connect
+
+<p align="center">
+
+<a href="https://harshbhardwaj-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/harshsfd/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Harshsfd">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:harshbhardwajsfd@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### ⭐ If you find my projects useful, consider giving them a star!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6C63FF&height=120&section=footer"/>
+
+</p>
